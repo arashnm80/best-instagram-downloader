@@ -10,3 +10,4 @@ test.py
 nohup.out
 session
 instagram_response.json
+*.pid
